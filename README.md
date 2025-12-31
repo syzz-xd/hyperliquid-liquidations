@@ -1,2 +1,10 @@
-# hyperliquid-liquidations
-Real-time monitoring bot for HyperLiquid perpetual futures. Detects large liquidations and sends Discord alerts.  Features: • Real-time WebSocket connection to HyperLiquid API • Intelligent liquidation detection with configurable thresholds • Discord webhook notifications with formatted alerts • Automatic reconnection with exponential backoff •
+# HyperLiquid Liquidation Alert Bot
+
+Real-time monitoring of HyperLiquid perpetual futures for large liquidations with Discord notifications.
+
+## 🔧 Installation
+
+1. Clone the repository:
+```bash
+git clone https://github.com/yourusername/hyperliquid-liquidation-bot.git
+cd hyperliquid-liquidation-bot
